@@ -1,0 +1,153 @@
+/* ===========================
+   GLOBAL STYLING
+=========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===========================
+   MAIN CONTAINER
+=========================== */
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+#root > * {
+  background: white;
+  width: 450px;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+#root > *:hover {
+  transform: translateY(-5px);
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* ===========================
+   INPUT SECTION
+=========================== */
+
+div > input[type="text"] {
+  width: 70%;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+}
+
+div > input[type="text"]:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 6px rgba(102, 126, 234, 0.5);
+}
+
+div > button {
+  padding: 10px 16px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #667eea;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+div > button:hover {
+  background: #5a67d8;
+  transform: scale(1.05);
+}
+
+/* ===========================
+   TODO LIST
+=========================== */
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f7f8fc;
+  padding: 12px 15px;
+  margin-top: 15px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.todo-item:hover {
+  background: #eef0ff;
+  transform: scale(1.02);
+}
+
+/* Checkbox */
+
+.todo-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+/* Text */
+
+.todo-item p {
+  flex: 1;
+  margin-left: 12px;
+  font-size: 15px;
+  color: #333;
+  word-break: break-word;
+}
+
+/* Delete Button */
+
+.todo-item button {
+  background: #ff4d4f;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.todo-item button:hover {
+  background: #e63946;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 500px) {
+  #root > * {
+    width: 90%;
+  }
+
+  div > input[type="text"] {
+    width: 60%;
+  }
+}
